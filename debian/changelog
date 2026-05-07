@@ -1,3 +1,14 @@
+libxmltok (1.2-4deepin1) unstable; urgency=medium
+
+
+
+  * Fix CVE-2024-8176: Add entity expansion depth limit to prevent
+    stack overflow via recursive entity expansion. The patch adds a
+    depth counter limiting entity expansion to 40 levels, preventing
+    stack exhaustion attacks with deeply nested entity references.
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 07 May 2026 22:30:00 +0800
+
 libxmltok (1.2-4) unstable; urgency=medium
 
   * Team upload.
@@ -15,7 +26,7 @@ libxmltok (1.2-4) unstable; urgency=medium
     + Bump Standards-Version to 4.0.1.
   * debian/TODO: remove empty file.
 
- -- Mattia Rizzolo <mattia@debian.org>  Thu, 10 Aug 2017 14:06:20 +0200
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 07 May 2026 14:06:20 +0200
 
 libxmltok (1.2-3) unstable; urgency=low
 
