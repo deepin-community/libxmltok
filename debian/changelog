@@ -1,3 +1,15 @@
+libxmltok (1.2-5) unstable; urgency=medium
+
+  * Team upload.
+  * Fix CVE-2024-8176: Add entity expansion depth limit to prevent
+    stack overflow from deeply nested entity references.
+    - Add XML_ENTITY_EXPANSION_DEPTH_MAX limit (40 levels)
+    - Add XML_ERROR_ENTITY_DEPTH_EXCEEDED error code
+    - Track depth in OPEN_INTERNAL_ENTITY structure
+    - Check depth when processing general and parameter entities
+
+ -- deepin-ci-robot <packages@deepin.org>  Fri, 09 May 2026 17:50:00 +0800
+
 libxmltok (1.2-4) unstable; urgency=medium
 
   * Team upload.
